@@ -1,0 +1,1 @@
+This is a starter project for the Advanced APIs course.  It includes instructions  on how to get the project set up locally, and also the starter code.  Once this application is running on your machine, you will be ready to start building your own API.
