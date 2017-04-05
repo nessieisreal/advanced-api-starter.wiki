@@ -14,4 +14,4 @@ We will be using MongoLab for cloud data storage.  If you want to store your dat
 
 7. Set up a user and password for your database user.  
 
-8. TODO: add where to put connection string here....
+8. Copy the connection string from the top of the page and paste into the app in `app.js` where it says `mongo_db_connection_string`.  Uncomment this code block and replace the username and password in the connection string with the username and password you just created in the previous step.  You are now ready to run the app and connect to the cloud data storage.
