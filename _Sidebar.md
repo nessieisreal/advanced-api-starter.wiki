@@ -5,4 +5,5 @@
   * [MongoLab Setup](https://github.com/nessieisreal/advanced-api-starter/wiki/MongoLab-Setup)
   * [Populating Data](https://github.com/nessieisreal/advanced-api-starter/wiki/Populating-Data)
 * Building the API
+  * [Basic Routing](https://github.com/nessieisreal/advanced-api-starter/wiki/Routes)
 * [FAQ](https://github.com/nessieisreal/advanced-api-starter/wiki/FAQ)
