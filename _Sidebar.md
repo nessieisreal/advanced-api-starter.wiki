@@ -6,4 +6,5 @@
   * [Populating Data](https://github.com/nessieisreal/advanced-api-starter/wiki/Populating-Data)
 * Building the API
   * [Basic Routing](https://github.com/nessieisreal/advanced-api-starter/wiki/Routes)
+  * [Organizing your Routes](https://github.com/nessieisreal/advanced-api-starter/wiki/Organizing-Routes)
 * [FAQ](https://github.com/nessieisreal/advanced-api-starter/wiki/FAQ)
