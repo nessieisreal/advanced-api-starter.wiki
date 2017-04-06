@@ -2,7 +2,7 @@ We will be using MongoLab for cloud data storage.  If you want to store your dat
 
 1. Navigate to https://mlab.com/ and sign up.  (Must verify your email after signing up to continue.)
 
-2. Once you have verified your email address, the `Create New` button under MongoDB Deployments will become enabled.  Click that button.  
+2. Once you have verified your email address, the `Create New` button under **MongoDB Deployments** will become enabled.  Click that button.  
 
 3. Select `Single Node` and the `Sandbox` free option.  Set the `Database Name` to `caponeapis` and leave the other options as default.
 
