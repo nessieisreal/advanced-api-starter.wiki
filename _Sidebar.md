@@ -8,4 +8,7 @@
   * [Basic Routing](https://github.com/nessieisreal/advanced-api-starter/wiki/Routes)
   * [Organizing your Routes](https://github.com/nessieisreal/advanced-api-starter/wiki/Organizing-Routes)
   * [Defining Data Models](https://github.com/nessieisreal/advanced-api-starter/wiki/Define-Your-Data-Models)
+  * [Implementing A Find All]
+  * [Implementing A Find One]
+  * [Creating Data]
 * [FAQ](https://github.com/nessieisreal/advanced-api-starter/wiki/FAQ)
