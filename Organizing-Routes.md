@@ -1,6 +1,20 @@
-Now it's time to organize your routes so it's not a jumble of sadness. 
+# Now it's time to organize your routes so it's not a jumble of sadness. 
 
-Create a folder in your root directory called `resources`
+
+## First
+
+Create a file in your root directory named `routes.js` This is where a list of your routes will live. Routing in this sense is essentially the URL address/parameters of your endpoint. 
+
+Put this in it.
+
+    module.exports = function(app){
+        var zoo = require('./resources/zoo');
+        app.get('/zoo', zoo.findAll);
+    }
+
+## Next
+
+Create a folder in your root directory named `resources`
 
 Create a file inside the `resources` folder named `zoo.js`
 
